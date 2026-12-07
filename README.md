@@ -1,5 +1,4 @@
-# Moteur de recherche Reuters-21578 (Phases 1 et 2)
-
+# Moteur de recherche Reuters-21578 
 Application de bureau PyQt6 : indexation d'un corpus, moteur de recherche pour invités et
 utilisateurs connectés, évaluation des modèles. Les algorithmes (prétraitement, stemming de Porter,
 pondérations, index, fonctions de matching, mesures d'évaluation) sont codés à la main :
